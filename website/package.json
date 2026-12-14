@@ -2,7 +2,7 @@
   "name": "tether-cli-website",
   "version": "0.0.1",
   "dependencies": {
-    "astro": "5.17.2"
+    "astro": "7.5.1"
   },
   "scripts": {
     "dev": "astro dev",
