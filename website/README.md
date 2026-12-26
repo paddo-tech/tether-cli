@@ -64,12 +64,12 @@ Diagrams use SVG icons and HTML labels. The flow diagrams change direction on na
 
 ## Deployment
 
-The repository uses Fly.io for website hosting.
+Cloudflare Workers hosts the website.
 
 The deployment workflow is `.github/workflows/deploy-website.yml` at the repository root.
 
 ```bash
-fly deploy
+bun run build && bunx wrangler@4.177.0 deploy
 ```
 
 Run the deployment command from this directory.
