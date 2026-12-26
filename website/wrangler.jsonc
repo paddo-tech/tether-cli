@@ -1,0 +1,10 @@
+{
+  "name": "tether-cli-website",
+  "compatibility_date": "2026-12-24",
+  "routes": [{ "pattern": "tether-cli.com/*", "zone_name": "tether-cli.com" }],
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
