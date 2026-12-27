@@ -1158,10 +1158,7 @@ impl Config {
             "projects",
             "profiles",
         ];
-        if reserved.contains(&name) {
-            return false;
-        }
-        true
+        !reserved.contains(&name)
     }
 
     /// Get collab directory for a specific collab name
